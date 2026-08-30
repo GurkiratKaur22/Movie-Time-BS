@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MovieTime - Registration</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">🎬 MovieTime</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navContent">
+
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="catalogue.html">Movie Catalogue</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Browse by Genre</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="catalogue.html">Action</a></li>
+            <li><a class="dropdown-item" href="catalogue.html">Sci-Fi</a></li>
+            <li><a class="dropdown-item" href="catalogue.html">Drama</a></li>
+            <li><a class="dropdown-item" href="catalogue.html">Comedy</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="login.html">Login</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="register.html">Register</a>
+        </li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-search"></i></span>
+          <input class="form-control" type="search" placeholder="Search movies...">
+        </div>
+      </form>
+
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+<center>
+
+<h2>New User Registration</h2>
+
+<i class="bi bi-person-circle avatar-icon"></i>
+
+<div class="alert alert-success alert-dismissible fade show" role="alert">
+  <i class="bi bi-check-circle-fill"></i>
+  Registration successful! Please login to continue.
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+
+<p>Fill in the form below to create your MovieTime account.</p>
+
+<form action="#" method="POST">
+
+  Full Name: <br>
+  <input type="text" name="fullname" placeholder="Enter your full name"><br><br>
+
+  Email Address: <br>
+  <input type="email" name="email" placeholder="Enter your email"><br><br>
+
+  Phone Number: <br>
+  <input type="tel" name="phone" placeholder="Enter your phone number"><br><br>
+
+  Date of Birth: <br>
+  <input type="date" name="dob"><br><br>
+
+  Gender: <br>
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female
+  <input type="radio" name="gender" value="other"> Other
+  <br><br>
+
+  Password: <br>
+  <input type="password" name="password" placeholder="Create a password"><br><br>
+
+  Confirm Password: <br>
+  <input type="password" name="confirm_password" placeholder="Re-enter password"><br><br>
+
+  City: <br>
+  <select name="city">
+    <option value="pune" selected>Pune</option>
+    <option value="mumbai">Mumbai</option>
+    <option value="delhi">Delhi</option>
+    <option value="bangalore">Bangalore</option>
+  </select><br><br>
+
+  Favourite Movie Genres: <br>
+  <input type="checkbox" name="genre" value="action"> Action
+  <input type="checkbox" name="genre" value="comedy"> Comedy
+  <input type="checkbox" name="genre" value="drama"> Drama
+  <input type="checkbox" name="genre" value="scifi"> Sci-Fi
+  <br><br>
+
+  Address: <br>
+  <textarea name="address" rows="4" cols="40" placeholder="Enter your address"></textarea><br><br>
+
+  Upload Profile Picture: <br>
+  <input type="file" name="profile_pic" accept="image/*" class="form-control" style="max-width:300px; margin:0 auto;"><br><br>
+
+  <input type="checkbox" name="terms" value="agree"> I agree to the Terms and Conditions<br><br>
+
+  <input type="submit" value="Register">
+  <input type="reset" value="Clear Form">
+
+</form>
+
+<hr>
+
+<p><small>Already registered? <a href="login.html">Login here</a></small></p>
+
+</center>
+
+</div><!-- /container -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

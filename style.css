@@ -1,0 +1,251 @@
+/* =========================================================
+   MovieTime - style.css
+   Loaded AFTER Bootstrap in every HTML file, so these rules
+   override Bootstrap's defaults and restore the original theme.
+   ========================================================= */
+
+/* ---------- Base Page Styling ---------- */
+body {
+    background-color: #f4f1ec;
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3,
+.navbar-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+h1 {
+    color: #141414;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.site-footer {
+    text-align: center;
+    color: #777;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e50914;
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* ---------- Navbar — restores original red/cream nav look ---------- */
+.navbar {
+    background-color: #fdeaea;
+    border-bottom: 2px solid #e50914;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #141414 !important;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: #e50914 !important;
+    font-weight: 500;
+    margin: 0 6px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #e50914;
+    color: white !important;
+}
+
+.dropdown-menu {
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #e50914;
+    color: white;
+}
+
+.input-group-text {
+    background-color: white;
+    color: #e50914;
+    border-color: #ccc;
+}
+
+.form-control:focus {
+    border-color: #e50914;
+    box-shadow: 0 0 0 0.2rem rgba(229, 9, 20, 0.15);
+}
+
+/* ---------- General links (Login here, Register here, etc.) ---------- */
+a {
+    color: #e50914;
+}
+
+/* ---------- Book Now button (kept separate from Bootstrap's .btn) ---------- */
+.btn-book {
+    display: inline-block;
+    background-color: #e50914;
+    color: white !important;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-top: 8px;
+    font-family: 'Poppins', Arial, sans-serif;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-book:hover {
+    background-color: #141414;
+    transform: scale(1.05);
+}
+
+/* ---------- Hero image — simple rounded rectangle, no circle ---------- */
+.hero-img {
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Avatar icon on Login/Register (icon, not a photo) ---------- */
+.avatar-icon {
+    font-size: 80px;
+    color: #e50914;
+    display: block;
+    margin: 10px auto;
+}
+
+/* ---------- Card-style Form (Login / Register) ---------- */
+form {
+    display: inline-block;
+    text-align: left;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.15);
+    padding: 25px 35px;
+    margin: 20px auto;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="password"],
+form input[type="date"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+form input[type="submit"],
+form input[type="reset"] {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    margin: 10px 8px 0 0;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Poppins', Arial, sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+    background-color: #141414;
+}
+
+/* ---------- List Styling ---------- */
+ol {
+    line-height: 1.9;
+}
+
+ul li {
+    margin-bottom: 6px;
+    color: #333;
+}
+
+ul li::marker {
+    color: #e50914;
+}
+
+dl {
+    background-color: #fdeaea;
+    padding: 15px 25px;
+    border-radius: 8px;
+    max-width: 480px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+dt {
+    font-weight: bold;
+    color: #e50914;
+    margin-top: 8px;
+}
+
+dd {
+    margin: 2px 0 6px 0;
+    color: #333;
+}
+
+/* ---------- Movie Catalogue Grid Cards ---------- */
+.movie-col {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+    padding: 20px 15px;
+    margin-bottom: 30px;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.movie-col:hover {
+    transform: translateY(-6px);
+}
+
+img {
+    border-radius: 8px;
+}
+
+/* ---------- Alerts & Pagination ---------- */
+.alert {
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 15px auto;
+    text-align: left;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.pagination {
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.pagination .page-link {
+    color: #e50914;
+    border-radius: 6px;
+    margin: 0 3px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #e50914;
+    border-color: #e50914;
+}
+
+.pagination .page-link:hover {
+    background-color: #fdeaea;
+    color: #141414;
+}
